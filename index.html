@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sumi Siyad — Physical Chemistry Researcher. Classified Dossier." />
+  <title>SIYAD // CLASSIFIED DOSSIER</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Global CRT scanlines -->
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="rad-icon">☢</span>
+        <span class="logo-name">SIYAD</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about"        class="nav-link">// DOSSIER</a></li>
+        <li><a href="#research"     class="nav-link">// OPERATIONS</a></li>
+        <li><a href="#education"    class="nav-link">// RECORDS</a></li>
+        <li><a href="#skills"       class="nav-link">// CAPABILITIES</a></li>
+        <li><a href="#projects"     class="nav-link">// MISSIONS</a></li>
+        <li><a href="#contact"      class="nav-link contact-btn">// CONTACT</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <canvas id="radCanvas"></canvas>
+    <div class="hero-content">
+      <div class="warning-tape" aria-hidden="true">
+        <span>⚠ CLASSIFIED ⚠ RESTRICTED ⚠ CLASSIFIED ⚠ RESTRICTED ⚠ CLASSIFIED ⚠ RESTRICTED ⚠ CLASSIFIED ⚠</span>
+      </div>
+      <div class="terminal-boot">
+        <span class="t-line">SYSTEM BOOT... <span class="t-ok">[OK]</span></span>
+        <span class="t-line">LOADING SUBJECT FILE... <span class="t-ok">[OK]</span></span>
+        <span class="t-line">CLEARANCE VERIFIED... <span class="t-ok">[GRANTED]</span></span>
+      </div>
+      <h1 class="hero-name glitch" data-text="SUMI SIYAD">SUMI SIYAD</h1>
+      <p class="hero-designation">POSTGRADUATE RESEARCH FELLOW</p>
+      <p class="hero-division">[ PHYSICAL CHEMISTRY DIVISION &nbsp;//&nbsp; CSIR-NCL &nbsp;//&nbsp; INDIA ]</p>
+      <p class="hero-desc">
+        Field researcher specialising in electrochemical energy systems, seawater electrolysis,
+        and advanced electrocatalyst synthesis. Active across three high-security research installations.
+      </p>
+      <div class="hero-actions">
+        <a href="#research" class="btn btn-primary"><i class="fas fa-radiation"></i> VIEW OPERATIONS</a>
+        <a href="#contact"  class="btn btn-outline"><i class="fas fa-satellite-dish"></i> OPEN CHANNEL</a>
+      </div>
+      <!-- Geiger counter widget -->
+      <div class="geiger-widget">
+        <span class="geiger-label">☢ RAD LEVEL</span>
+        <div class="geiger-track">
+          <div class="geiger-fill" id="geigerFill"></div>
+        </div>
+        <span class="geiger-val" id="geigerVal">0.14</span>
+        <span class="geiger-unit">μSv/h</span>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">2+</span><span class="stat-label">YRS ACTIVE</span></div>
+        <div class="stat-sep">//</div>
+        <div class="stat"><span class="stat-num">04</span><span class="stat-label">OPERATIONS</span></div>
+        <div class="stat-sep">//</div>
+        <div class="stat"><span class="stat-num">8TH</span><span class="stat-label">CAT RANK</span></div>
+      </div>
+    </div>
+    <a href="#about" class="hero-scroll">
+      <span>SCROLL</span>
+      <div class="scroll-arrow"><i class="fas fa-chevron-down"></i></div>
+    </a>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">FILE NO. 001</span>
+        <h2 class="section-title">SUBJECT DOSSIER</h2>
+        <div class="hazard-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual fade-in">
+          <div class="dossier-frame">
+            <div class="dossier-corner tl"></div>
+            <div class="dossier-corner tr"></div>
+            <div class="dossier-corner bl"></div>
+            <div class="dossier-corner br"></div>
+            <div class="photo-wrap">
+              <img src="profile.png" alt="Sumi Siyad" onerror="this.style.display='none'" />
+              <div class="photo-overlay"></div>
+            </div>
+            <div class="dossier-id">
+              <span>ID: SS-2024-NCL</span>
+              <span>STATUS: <span class="status-active">ACTIVE</span></span>
+            </div>
+          </div>
+          <div class="field-cards">
+            <div class="field-card"><span class="fc-label">LOCATION</span><span class="fc-val">Kottayam, Kerala, IN</span></div>
+            <div class="field-card"><span class="fc-label">CONTACT</span><span class="fc-val">sumi.siyad.28@gmail.com</span></div>
+            <div class="field-card"><span class="fc-label">PHONE</span><span class="fc-val">+91 9778701038</span></div>
+            <div class="field-card"><span class="fc-label">DOB</span><span class="fc-val">28 OCT 1997</span></div>
+          </div>
+        </div>
+        <div class="about-content fade-in">
+          <div class="classified-header">
+            <span class="cl-stamp">// CLASSIFIED //</span>
+            <span class="cl-ref">REF: CSIR-NCL-2025</span>
+          </div>
+          <p class="about-text">
+            Postgraduate in Physical Chemistry with <strong>2+ years of hands-on research experience</strong> in
+            electrochemistry, energy storage, and analytical chemistry. Currently deployed as
+            Postgraduate Research Fellow at <strong>CSIR-National Chemical Laboratory, Pune</strong>.
+          </p>
+          <p class="about-text">
+            Skilled in Zn–air batteries, AEM electrolysers, carbon-dot biosensors, and seawater electrolysis.
+            <strong>CSIR-NET PhD qualified</strong> (July 2024). Ranked <strong>8th in MGU CAT 2020</strong>.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight">
+              <div class="hl-icon"><i class="fas fa-certificate"></i></div>
+              <div>
+                <h4>CSIR-NET QUALIFIED</h4>
+                <p>PhD-NET Scholarship · Chemical Sciences · July 2024</p>
+              </div>
+            </div>
+            <div class="highlight">
+              <div class="hl-icon"><i class="fas fa-flask"></i></div>
+              <div>
+                <h4>CSIR-NCL RESEARCH FELLOW</h4>
+                <p>National Chemical Laboratory, Pune</p>
+              </div>
+            </div>
+            <div class="highlight">
+              <div class="hl-icon"><i class="fas fa-atom"></i></div>
+              <div>
+                <h4>GREEN ENERGY SPECIALIST</h4>
+                <p>Seawater electrolysis · Hydrogen production</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RESEARCH ===================== -->
+  <section class="section section-alt" id="research">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">OPERATIONAL LOG</span>
+        <h2 class="section-title">FIELD OPERATIONS</h2>
+        <div class="hazard-line"></div>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item fade-in">
+          <div class="tl-marker"><i class="fas fa-water"></i></div>
+          <div class="tl-card">
+            <div class="tl-ref">LOG-001 &nbsp;|&nbsp; ACTIVE DEPLOYMENT</div>
+            <div class="tl-header">
+              <div>
+                <h3>PROJECT RESEARCH FELLOW</h3>
+                <p class="tl-org">CSIR – National Chemical Laboratory (NCL), Pune</p>
+              </div>
+              <span class="tl-date">JUN 2025 – MAR 2026</span>
+            </div>
+            <p class="tl-supervisor"><i class="fas fa-user-secret"></i> Supervising Officer: Dr. Poulomi Roy</p>
+            <ul class="tl-points">
+              <li>Seawater electrolysis operations for green hydrogen production</li>
+              <li>Electrochemical characterisation via Biologic workstation and RDE</li>
+              <li>Electrocatalyst synthesis and structural analysis via XRD, SEM</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tag">Seawater Electrolysis</span><span class="tag">Green Hydrogen</span>
+              <span class="tag">Electrocatalysts</span><span class="tag">XRD</span><span class="tag">SEM</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-in">
+          <div class="tl-marker"><i class="fas fa-circle-nodes"></i></div>
+          <div class="tl-card">
+            <div class="tl-ref">LOG-002</div>
+            <div class="tl-header">
+              <div>
+                <h3>PROJECT RESEARCHER – CARBON DOT BIOSENSOR</h3>
+                <p class="tl-org">Mahatma Gandhi University, Kottayam</p>
+              </div>
+              <span class="tl-date">NOV 2024 – APR 2025</span>
+            </div>
+            <p class="tl-supervisor"><i class="fas fa-user-secret"></i> Supervising Officer: Dr. Beena Mathew</p>
+            <ul class="tl-points">
+              <li>Synthesised fluorescent carbon dots; evaluated biosensor applications</li>
+              <li>Fluorescence and UV-Vis spectroscopy characterisation of optical properties</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tag">Carbon Dots</span><span class="tag">Biosensors</span>
+              <span class="tag">Fluorescence</span><span class="tag">UV-Vis</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-in">
+          <div class="tl-marker"><i class="fas fa-bolt"></i></div>
+          <div class="tl-card">
+            <div class="tl-ref">LOG-003</div>
+            <div class="tl-header">
+              <div>
+                <h3>PROJECT RESEARCHER – ELECTROLYSER &amp; AEM</h3>
+                <p class="tl-org">CSIR-NCL, Pune</p>
+              </div>
+              <span class="tl-date">AUG 2023 – FEB 2024</span>
+            </div>
+            <p class="tl-supervisor"><i class="fas fa-user-secret"></i> Supervising Officer: Dr. K. Selvaraj</p>
+            <ul class="tl-points">
+              <li>Investigated Anion Exchange Membrane (AEM) electrolysers for hydrogen generation</li>
+              <li>Electrochemical testing and membrane characterisation; maintained experimental records</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tag">AEM Electrolyser</span><span class="tag">Hydrogen</span>
+              <span class="tag">Membrane Analysis</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-in">
+          <div class="tl-marker"><i class="fas fa-battery-full"></i></div>
+          <div class="tl-card">
+            <div class="tl-ref">LOG-004</div>
+            <div class="tl-header">
+              <div>
+                <h3>PROJECT RESEARCHER – ZINC-AIR BATTERY</h3>
+                <p class="tl-org">CSIR-NCL, Pune</p>
+              </div>
+              <span class="tl-date">MAY 2022 – OCT 2022</span>
+            </div>
+            <p class="tl-supervisor"><i class="fas fa-user-secret"></i> Supervising Officer: Dr. Sreekumar Kurungot</p>
+            <ul class="tl-points">
+              <li>Synthesised FeCo alloy-embedded melamine formaldehyde resin-derived spheroid carbon</li>
+              <li>XRD, SEM, TEM characterisation; cathode catalyst evaluation for Zn-air batteries</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tag">Zn-Air Battery</span><span class="tag">FeCo Alloy</span>
+              <span class="tag">XRD · SEM · TEM</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">FILE NO. 003</span>
+        <h2 class="section-title">ACADEMIC RECORD</h2>
+        <div class="hazard-line"></div>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card fade-in">
+          <div class="edu-ref">REC-01</div>
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <span class="edu-score">82.5%</span>
+          <h3>MSc CHEMISTRY</h3>
+          <p class="edu-spec">Physical Chemistry Specialisation</p>
+          <p class="edu-inst">School of Chemical Sciences, Mahatma Gandhi University, Kottayam</p>
+          <span class="edu-date">DEC 2020 – NOV 2022</span>
+        </div>
+        <div class="edu-card fade-in">
+          <div class="edu-ref">REC-02</div>
+          <div class="edu-icon"><i class="fas fa-university"></i></div>
+          <span class="edu-score">78.8%</span>
+          <h3>BSc CHEMISTRY</h3>
+          <p class="edu-spec">Chemistry</p>
+          <p class="edu-inst">CMS College (Affiliated to MG University), Kottayam</p>
+          <span class="edu-date">JUN 2017 – APR 2020</span>
+        </div>
+        <div class="edu-card fade-in">
+          <div class="edu-ref">REC-03</div>
+          <div class="edu-icon"><i class="fas fa-school"></i></div>
+          <span class="edu-score">92%</span>
+          <h3>HIGHER SECONDARY (CBSE)</h3>
+          <p class="edu-spec">Class XII</p>
+          <p class="edu-inst">Belmont English Medium School, Kottayam</p>
+          <span class="edu-date">JUN 2013 – JUN 2015</span>
+        </div>
+        <div class="edu-card fade-in">
+          <div class="edu-ref">REC-04</div>
+          <div class="edu-icon"><i class="fas fa-book-open"></i></div>
+          <span class="edu-score">94%</span>
+          <h3>SSLC (CBSE)</h3>
+          <p class="edu-spec">Class X</p>
+          <p class="edu-inst">Belmont English Medium School, Kottayam</p>
+          <span class="edu-date">JUN 2012 – JUN 2013</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">ASSESSMENT MATRIX</span>
+        <h2 class="section-title">CAPABILITIES</h2>
+        <div class="hazard-line"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-block fade-in">
+          <div class="sb-header"><i class="fas fa-bolt"></i> ELECTROCHEMICAL</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Biologic Workstation</span>
+            <span class="skill-tag">Rotating Disk Electrode (RDE)</span>
+            <span class="skill-tag">Linear Sweep Voltammetry</span>
+            <span class="skill-tag">Cyclic Voltammetry (CV)</span>
+          </div>
+        </div>
+        <div class="skill-block fade-in">
+          <div class="sb-header"><i class="fas fa-wave-square"></i> SPECTROSCOPIC</div>
+          <div class="skill-tags">
+            <span class="skill-tag">UV-Vis Spectroscopy</span>
+            <span class="skill-tag">Fluorescence Spectroscopy</span>
+            <span class="skill-tag">IR / FTIR Spectroscopy</span>
+            <span class="skill-tag">Dynamic Light Scattering</span>
+            <span class="skill-tag">XRD Analysis</span>
+            <span class="skill-tag">SEM / TEM</span>
+          </div>
+        </div>
+        <div class="skill-block fade-in">
+          <div class="sb-header"><i class="fas fa-flask"></i> LABORATORY</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Material Synthesis</span>
+            <span class="skill-tag">Data Analysis</span>
+            <span class="skill-tag">Literature Review</span>
+            <span class="skill-tag">Scientific Documentation</span>
+            <span class="skill-tag">Experimental Design</span>
+          </div>
+        </div>
+      </div>
+      <div class="lang-block fade-in">
+        <div class="sb-header"><i class="fas fa-language"></i> LANGUAGES</div>
+        <div class="lang-rows">
+          <div class="lang-row">
+            <span class="lang-name">MALAYALAM</span>
+            <div class="lang-bar"><div class="lang-fill" data-width="100%"></div></div>
+            <span class="lang-lvl">NATIVE</span>
+          </div>
+          <div class="lang-row">
+            <span class="lang-name">ENGLISH</span>
+            <div class="lang-bar"><div class="lang-fill" data-width="90%"></div></div>
+            <span class="lang-lvl">FULL PROFESSIONAL</span>
+          </div>
+          <div class="lang-row">
+            <span class="lang-name">HINDI</span>
+            <div class="lang-bar"><div class="lang-fill" data-width="70%"></div></div>
+            <span class="lang-lvl">PROFESSIONAL WORKING</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">MISSION BRIEFINGS</span>
+        <h2 class="section-title">KEY PROJECTS</h2>
+        <div class="hazard-line"></div>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card featured fade-in">
+          <div class="proj-ref">MISSION // ALPHA — MSc DISSERTATION</div>
+          <div class="proj-icon"><i class="fas fa-battery-three-quarters"></i></div>
+          <h3>FeCo Alloy Embedded Melamine Formaldehyde Resin Derived Spheroid Carbon</h3>
+          <p class="proj-sub">PRIMARY Zn-AIR BATTERY APPLICATION</p>
+          <ul class="proj-points">
+            <li>Designed and synthesised novel spheroid carbon electrocatalysts via pyrolysis of FeCo-doped polymer resin</li>
+            <li>Characterised morphology and optical properties via DLS, SEM, UV-Vis, IR spectroscopy</li>
+            <li>Evaluated electrochemical performance for primary Zn-air battery cathode application</li>
+          </ul>
+          <div class="proj-tags">
+            <span class="tag">Zn-Air Battery</span><span class="tag">Electrocatalyst</span>
+            <span class="tag">Pyrolysis</span><span class="tag">DLS · SEM</span>
+          </div>
+        </div>
+        <div class="project-card fade-in">
+          <div class="proj-ref">MISSION // BETA — BSc PROJECT</div>
+          <div class="proj-icon"><i class="fas fa-leaf"></i></div>
+          <h3>Analysis of Curcumin Content in Turmeric</h3>
+          <p class="proj-sub">UV-VIS SPECTROPHOTOMETRIC QUANTIFICATION</p>
+          <ul class="proj-points">
+            <li>Quantitative determination of curcumin using UV-Vis spectrophotometry</li>
+            <li>Calibration curve development for accurate concentration measurement</li>
+          </ul>
+          <div class="proj-tags"><span class="tag">UV-Vis</span><span class="tag">Spectrophotometry</span></div>
+        </div>
+        <div class="project-card fade-in">
+          <div class="proj-ref">MISSION // GAMMA — BSc PROJECT</div>
+          <div class="proj-icon"><i class="fas fa-droplet"></i></div>
+          <h3>Analysis of Water Quality Parameters</h3>
+          <p class="proj-sub">PHYSICOCHEMICAL FIELD ANALYSIS</p>
+          <ul class="proj-points">
+            <li>Comprehensive physicochemical testing of water samples</li>
+            <li>Multi-parameter quality assessment for environmental monitoring</li>
+          </ul>
+          <div class="proj-tags"><span class="tag">Water Quality</span><span class="tag">Environmental</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ACHIEVEMENTS ===================== -->
+  <section class="section section-alt" id="achievements">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">COMMENDATIONS</span>
+        <h2 class="section-title">ACHIEVEMENTS</h2>
+        <div class="hazard-line"></div>
+      </div>
+      <div class="ach-grid">
+        <div class="ach-card fade-in">
+          <div class="ach-icon"><i class="fas fa-award"></i></div>
+          <div class="ach-body">
+            <div class="ach-ref">COMMENDATION-01 // JUL 2024</div>
+            <h3>CSIR-NET QUALIFIED</h3>
+            <p>Cleared India's premier national eligibility test for the PhD-NET Scholarship in Chemical Sciences — one of the nation's most competitive research fellowships.</p>
+          </div>
+        </div>
+        <div class="ach-card fade-in">
+          <div class="ach-icon"><i class="fas fa-trophy"></i></div>
+          <div class="ach-body">
+            <div class="ach-ref">COMMENDATION-02 // 2020</div>
+            <h3>RANKED 8TH — MGU CAT 2020</h3>
+            <p>Achieved 8th position in the competitive Common Admission Test for MSc Chemistry at Mahatma Gandhi University — demonstrating exceptional academic performance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== REFERENCES ===================== -->
+  <section class="section" id="references">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">VERIFIED CONTACTS</span>
+        <h2 class="section-title">AUTHORIZED REFERENCES</h2>
+        <div class="hazard-line"></div>
+      </div>
+      <div class="ref-grid">
+        <div class="ref-card fade-in">
+          <div class="ref-avatar">SK</div>
+          <div class="ref-body">
+            <h3>Dr. Sreekumar Kurungot</h3>
+            <p class="ref-title">Scientist, Physical &amp; Materials Chemistry Division</p>
+            <p class="ref-org">National Chemical Laboratory (NCL), Pune</p>
+            <div class="ref-contacts">
+              <span><i class="fas fa-phone"></i> +91-20-25902566</span>
+              <span><i class="fas fa-envelope"></i> k.sreekumar@ncl.res.in</span>
+            </div>
+          </div>
+        </div>
+        <div class="ref-card fade-in">
+          <div class="ref-avatar">ST</div>
+          <div class="ref-body">
+            <h3>Dr. Sabu Thomas</h3>
+            <p class="ref-title">Retd. Vice Chancellor &amp; Professor of Polymer Science</p>
+            <p class="ref-org">Mahatma Gandhi University, Kottayam</p>
+            <div class="ref-contacts">
+              <span><i class="fas fa-phone"></i> +91 9447223452</span>
+              <span><i class="fas fa-envelope"></i> sabuthomas@mgu.ac.in</span>
+            </div>
+          </div>
+        </div>
+        <div class="ref-card fade-in">
+          <div class="ref-avatar">BM</div>
+          <div class="ref-body">
+            <h3>Dr. Beena Mathew</h3>
+            <p class="ref-title">Associate Professor, Physical Chemistry</p>
+            <p class="ref-org">School of Chemical Sciences, MGU, Kottayam</p>
+            <div class="ref-contacts">
+              <span><i class="fas fa-phone"></i> +91 9447145412</span>
+              <span><i class="fas fa-envelope"></i> beenamathew@mgu.ac.in</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section section-dark" id="contact">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag light">ENCRYPTED CHANNEL</span>
+        <h2 class="section-title light">ESTABLISH CONTACT</h2>
+        <div class="hazard-line"></div>
+      </div>
+      <div class="contact-grid">
+        <a href="mailto:sumi.siyad.28@gmail.com" class="contact-card fade-in">
+          <div class="cc-icon"><i class="fas fa-envelope"></i></div>
+          <span class="cc-label">EMAIL CHANNEL</span>
+          <span class="cc-val">sumi.siyad.28@gmail.com</span>
+        </a>
+        <a href="tel:+919778701038" class="contact-card fade-in">
+          <div class="cc-icon"><i class="fas fa-phone"></i></div>
+          <span class="cc-label">VOICE CHANNEL</span>
+          <span class="cc-val">+91 9778701038</span>
+        </a>
+        <a href="https://www.linkedin.com/in/sumi-siyad-3b61243a7/" target="_blank" rel="noopener noreferrer" class="contact-card fade-in">
+          <div class="cc-icon"><i class="fab fa-linkedin-in"></i></div>
+          <span class="cc-label">LINKEDIN</span>
+          <span class="cc-val">sumi-siyad</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="rad-icon">☢</span>
+          <span>SIYAD &nbsp;//&nbsp; PHYSICAL CHEMISTRY RESEARCHER</span>
+        </div>
+        <span class="footer-copy">// CLASSIFIED // © 2025 SUMI SIYAD // ALL RIGHTS RESERVED</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
